@@ -2,7 +2,7 @@ import { getDB } from './db.js';
 
 const fartpalace = new WebsimSocket();
 
-export async function sendToPoGePalace(cardData) {
+export async function sendToFartPalace(cardData) {
   try {
     // First fetch the image and convert it to a File object
     const response = await fetch(cardData.imageUrl);
